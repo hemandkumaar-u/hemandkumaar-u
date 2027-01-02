@@ -30,7 +30,7 @@ Featured Projects
 
 GitHub Analytics
 
-<div align="center"> <img height="165" src="https://github-stats-extended.vercel.app/api?username=hemandkumaar-u&show_icons=true&bg_color=0D1117&border_color=30363D&title_color=5CB894&icon_color=6CC39A&text_color=C9D1D9&ring_color=5CB894" alt="GitHub Stats" /> <img height="165" src="https://streak-stats.demolab.com?user=hemandkumaar-u&background=0D1117&border=30363D&stroke=30363D&ring=5CB894&fire=6CC39A&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=5CB894&sideLabels=6CC39A&dates=8B949E" alt="GitHub Streak" /> </div>
+<table width="100%"> <tr> <td width="38%" align="center" valign="middle"> <a href="https://www.google.com/search?q=https://gitfut.com/hemandkumaar-u"><img height="340" src="https://www.google.com/search?q=https://gitfut.com/hemandkumaar-u.png" alt="Hemand Kumaar GitFut Card" /></a> </td> <td width="62%" align="center" valign="middle"> <img width="100%" src="./profile/stats.svg" alt="GitHub Stats" /> <br/><br/> <img width="100%" src="https://streak-stats.demolab.com?user=hemandkumaar-u&background=0D1117&border=30363D&stroke=30363D&ring=5CB894&fire=6CC39A&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=5CB894&sideLabels=6CC39A&dates=8B949E" alt="GitHub Streak" /> </td> </tr> </table>
 
 <br/>
 
